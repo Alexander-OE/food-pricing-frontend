@@ -87,10 +87,3 @@ src/
   types/                  TypeScript types copied from the API contract
 ```
 
-## Design notes
-
-- Warm off-white background, deep green main colour, amber accent. Light and dark mode (toggle in the navbar and the admin sidebar).
-- Price direction is from a shopper's point of view: **rising = red ↑, falling = green ↓, steady = grey →**, always with an arrow and a word.
-- Fonts: Bricolage Grotesque (headings and big numbers) and Plus Jakarta Sans (text), loaded with `next/font`.
-- Naira is formatted with `Intl.NumberFormat("en-NG")`, for example `₦1,250`.
-- The commodity photos come from the backend (`/images/commodities/...`). Most are Creative Commons licensed. The credit data is kept (`/images/commodities/credits.json` on the backend, plus `getImageCredits`, `useImageCredits` and `CreditsList` here) but is not shown on any page at the moment.
